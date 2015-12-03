@@ -1,10 +1,4 @@
-#Like!
-  When in doubt, come here to yelp
-
-#product description
- A service for reputation generation and personal blah blah blah blah, just give me your money
-
-Welcome to the LIKE wiki!
+Welcome to the Like wiki! You can find information related to the building of Like and everything else.
 
 ## Week schedule
 
@@ -32,4 +26,4 @@ Day 2:
 Group code review (by feature) and spiking will be scheduled as needed.
 
 ## Git workflow
-[Git workflow](https://cldup.com/qQvpX4x3hP.png)
+![Git-workflow](https://cldup.com/qQvpX4x3hP.png)
