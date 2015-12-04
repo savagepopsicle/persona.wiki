@@ -1,4 +1,4 @@
 * [Top](#like)
 * [Week schedule](#week-schedule)
-* [Sprint Schedule](#sprint-schedule-2-days)
+* [Sprint Schedule](#sprint-schedule)
 * [Git workflow](#git-workflow)
