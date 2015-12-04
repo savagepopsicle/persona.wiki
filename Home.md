@@ -33,3 +33,18 @@ no merging without passing all tests!
 always rebase with upstream master first to resolve with any potential
 conflicts
 ![Git-workflow](https://cldup.com/qQvpX4x3hP.png)
+
+##tech stack:
+server: ruby on rails, rapid prototyping and iteration tighter sql database integration
+db: postgresql
+front end: angular.js
+deployment: AWS
+testing: Rspec for backend, Mocha, chai, karma for front end.
+task runner: Grunt
+
+##team:
+ ###division of labor: 
+ feature based: you take the feature, you implement it front and back
+ ###role:
+ Product Owner: Yinfeng
+ Scrum Master: Aaron
