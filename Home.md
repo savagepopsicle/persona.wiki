@@ -1,6 +1,6 @@
 Welcome to the Like wiki! You can find information related to the development of Like and everything else.
 
-## Week schedule
+## Week Schedule
 
 - Week 1 v0.1 (MVP)
 
@@ -10,7 +10,7 @@ Welcome to the Like wiki! You can find information related to the development of
 
 ## Sprint Schedule
 
-This project is based on two-day sprints.
+This project is based on two-day sprints. Every week consists of three sprints.
 
 Day 1:
 - 10:10 Stand up 1: recap the plan for last stand up
@@ -31,13 +31,13 @@ Group code review (by feature) and spiking will be scheduled as needed.
 - Backend  | [RDoc](http://rdoc.sourceforge.net/)
 - Database | [dbdsgnr](http://dbdsgnr.appspot.com/)
 
-## Git workflow
+## Git Workflow
 
 Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 ![Git-workflow](https://cldup.com/qQvpX4x3hP.png)
 
-## Tech stack
+## Tech Stack
 
 - Server: Ruby on Rails (for rapid prototyping, iteration, and tighter SQL database integration)
 - Database: PostgreSQL (with Active Record)
