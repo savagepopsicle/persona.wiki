@@ -1,4 +1,8 @@
 * [Top](#like)
 * [Week schedule](#week-schedule)
 * [Sprint Schedule](#sprint-schedule)
+* [Documentation](#documentation)
 * [Git workflow](#git-workflow)
+* [Tech stack](#tech-stack)
+* [Architecture](#architecture)
+* [Team](#team)
