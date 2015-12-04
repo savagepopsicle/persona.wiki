@@ -32,20 +32,21 @@ Group code review (by feature) and spiking will be scheduled as needed.
 - Database | [dbdsgnr](http://dbdsgnr.appspot.com/)
 
 ## Git workflow
-no merging without passing all tests!
-always rebase with upstream master first to resolve with any potential
-conflicts
+
+Should pass all test and rebase from `savagepopsicle/like/master` before merge.
+
 ![Git-workflow](https://cldup.com/qQvpX4x3hP.png)
 
 ## Tech stack
+
 - Server: Ruby on Rails for rapid prototyping, iteration, and tighter SQL database integration.
 - Database: PostgreSQL
 - Front End: AngularJS
 - Deployment: AWS
-- Testing
-    - Rspec for backend, Mocha, chai
-    - karma for front end.
-- task runner: Grunt
+- Testing:
+    - Back end: Rspec
+    - Front end: Mocha, Chai, and Karma
+- Task runner: Grunt
 
 ##Team
 #####Division of Labor: 
