@@ -40,7 +40,7 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 ## Tech stack
 
 - Server: Ruby on Rails (for rapid prototyping, iteration, and tighter SQL database integration)
-- Database: PostgreSQL + Active Record
+- Database: PostgreSQL (with Active Record)
 - Frontend: AngularJS
 - Deployment: AWS
 - Testing:
