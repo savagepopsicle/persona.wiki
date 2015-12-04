@@ -1,4 +1,4 @@
-Welcome to the Like wiki! You can find information related to the building of Like and everything else.
+Welcome to the Like wiki! You can find information related to the development of Like and everything else.
 #workflow:
 ##schedule:
 ## Week schedule
