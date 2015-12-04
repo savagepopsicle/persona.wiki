@@ -1,6 +1,5 @@
 Welcome to the Like wiki! You can find information related to the development of Like and everything else.
-#workflow:
-##schedule:
+
 ## Week schedule
 
 - Week 1 v0.1 (MVP)
@@ -26,7 +25,7 @@ Day 2:
 
 Group code review (by feature) and spiking will be scheduled as needed.
 
-##documentation:
+## Documentation:
   Write your own documentation. Then use third party app to generate documentation R-doct
 
 ## Git workflow
