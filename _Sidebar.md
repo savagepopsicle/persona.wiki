@@ -1,4 +1,3 @@
-* [Top](#like)
 * [Week schedule](#week-schedule)
 * [Sprint Schedule](#sprint-schedule)
 * [Documentation](#documentation)
