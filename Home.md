@@ -50,13 +50,19 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 ## Architecture
 
-### MVP Architecture
+### MVP
 
-![MVP architecture](https://cldup.com/lfi_OcN7h0.png)
+#### MVP Architecture
 
-## UX Flow Chart
+![MVP architecture](https://cldup.com/7usay0HPOL.png)
 
-![Flow Chart]()
+#### MVP Database Schema
+
+![MVP database schema](https://cldup.com/669NW-sqNe.png “MVP database schem")
+
+#### MVP UX Flow Chart
+
+![MVP UX Flow Chart](https://cldup.com/fFCB0098W7.png "MVP UX Flow Chart")
 
 ## Team
 
