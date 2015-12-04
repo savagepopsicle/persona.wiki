@@ -9,7 +9,7 @@ Welcome to the Like wiki! You can find information related to the development of
 
 - Week 3 v0.3
 
-## Sprint Schedule (2 Days)
+## Sprint Schedule
 
 This project is based on two-day sprints.
 
