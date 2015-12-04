@@ -25,7 +25,7 @@ Day 2:
 
 Group code review (by feature) and spiking will be scheduled as needed.
 
-## Documentation:
+## Documentation
   
 - Frontend | [JSDocs](http://usejsdoc.org/)
 - Backend  | [RDoc](http://rdoc.sourceforge.net/)
@@ -37,7 +37,7 @@ always rebase with upstream master first to resolve with any potential
 conflicts
 ![Git-workflow](https://cldup.com/qQvpX4x3hP.png)
 
-## Tech stack:
+## Tech stack
 - Server: Ruby on Rails for rapid prototyping, iteration, and tighter SQL database integration.
 - Database: PostgreSQL
 - Front End: AngularJS
@@ -47,7 +47,7 @@ conflicts
     - karma for front end.
 - task runner: Grunt
 
-##Team:
+##Team
 #####Division of Labor: 
  Feature based: All features are created in fullstack manner (backend to frontend).
 #####Role:
