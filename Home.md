@@ -27,8 +27,7 @@ Day 2:
 Group code review (by feature) and spiking will be scheduled as needed.
 
 ##documentation:
-  write your own documentation
-  then use third party app to generate documentation r-doctse
+  Write your own documentation. Then use third party app to generate documentation R-doct
 
 ## Git workflow
 no merging without passing all tests!
