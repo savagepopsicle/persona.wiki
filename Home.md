@@ -4,8 +4,6 @@ Welcome to the Like wiki! You can find information related to the development of
 
 - Week 1 v0.1 (MVP)
 
-![MVP architecture](https://cldup.com/lfi_OcN7h0.png)
-
 - Week 2 v0.2
 
 - Week 3 v0.3
@@ -49,6 +47,12 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
     - Backend: Rspec
     - Frontend: Mocha, Chai, and Karma
 - Task runner: Grunt
+
+## Architecture
+
+### MVP Architecture
+
+![MVP architecture](https://cldup.com/lfi_OcN7h0.png)
 
 ## Team
 
