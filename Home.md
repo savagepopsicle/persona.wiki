@@ -47,9 +47,9 @@ conflicts
     - karma for front end.
 - task runner: Grunt
 
-##team:
-###division of labor: 
- feature based: you take the feature, you implement it front and back
-###role:
+##Team:
+#####Division of Labor: 
+ Feature based: Each team member will design and implement fullstack feature.
+#####Role:
  Product Owner: Yinfeng
  Scrum Master: Aaron
