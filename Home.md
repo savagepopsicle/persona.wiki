@@ -46,8 +46,8 @@ testing: Rspec for backend, Mocha, chai, karma for front end.
 task runner: Grunt
 
 ##team:
- ###division of labor: 
+###division of labor: 
  feature based: you take the feature, you implement it front and back
- ###role:
+###role:
  Product Owner: Yinfeng
  Scrum Master: Aaron
