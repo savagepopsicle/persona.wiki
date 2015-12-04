@@ -49,7 +49,7 @@ conflicts
 
 ##Team:
 #####Division of Labor: 
- Feature based: Each team member will design and implement fullstack feature.
+ Feature based: All features are created in fullstack manner (backend to frontend).
 #####Role:
  Product Owner: Yinfeng
  Scrum Master: Aaron
