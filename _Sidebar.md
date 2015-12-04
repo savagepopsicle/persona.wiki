@@ -1,5 +1,4 @@
 * [Top](#like)
-* [Description](#product-description)
 * [Week schedule](#week-schedule)
 * [Sprint Schedule](#sprint-schedule)
 * [Git workflow](#git-workflow)
