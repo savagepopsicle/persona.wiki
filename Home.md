@@ -26,7 +26,10 @@ Day 2:
 Group code review (by feature) and spiking will be scheduled as needed.
 
 ## Documentation:
-  Write your own documentation. Then use third party app to generate documentation R-doct
+  
+- Frontend | [JSDocs](http://usejsdoc.org/)
+- Backend  | [RDoc](http://rdoc.sourceforge.net/)
+- Database | [dbdsgnr](http://dbdsgnr.appspot.com/)
 
 ## Git workflow
 no merging without passing all tests!
