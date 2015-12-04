@@ -37,13 +37,15 @@ always rebase with upstream master first to resolve with any potential
 conflicts
 ![Git-workflow](https://cldup.com/qQvpX4x3hP.png)
 
-##tech stack:
-server: ruby on rails, rapid prototyping and iteration tighter sql database integration
-db: postgresql
-front end: angular.js
-deployment: AWS
-testing: Rspec for backend, Mocha, chai, karma for front end.
-task runner: Grunt
+## Tech stack:
+- Server: Ruby on Rails for rapid prototyping, iteration, and tighter SQL database integration.
+- Database: PostgreSQL
+- Front End: AngularJS
+- Deployment: AWS
+- Testing
+    - Rspec for backend, Mocha, chai
+    - karma for front end.
+- task runner: Grunt
 
 ##team:
 ###division of labor: 
