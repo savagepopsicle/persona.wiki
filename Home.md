@@ -54,6 +54,10 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 ![MVP architecture](https://cldup.com/lfi_OcN7h0.png)
 
+## UX Flow Chart
+
+![Flow Chart]()
+
 ## Team
 
 - All features are created in fullstack manner (backend to frontend).
