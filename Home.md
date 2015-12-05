@@ -58,7 +58,7 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 #### MVP Database Schema
 
-![MVP database schema](https://cldup.com/669NW-sqNe.png "MVP database schem")
+![MVP database schema](https://cldup.com/1GzOPc7fEE.png "MVP database schem")
 
 #### MVP UX Flow Chart
 
