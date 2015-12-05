@@ -67,19 +67,19 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 #### MVP router
 
 **/**
-/signin
-/signout
-/register
-/dashboard
-/public/:username
+- /signin
+- /signout
+- /register
+- /dashboard
+- /public/:username
 
 **API**
-GET /api/profile/:id
-GET /api/browse/:location
-POST /api/user/signin
-POST /api/user/singout
-POST /api/user/create
-POST /api/vote
+* GET /api/profile/:id
+* GET /api/browse/:location
+* POST /api/user/signin
+* POST /api/user/singout
+* POST /api/user/create
+* POST /api/vote
 
 ## Team
 
