@@ -46,6 +46,7 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 - Testing:
     - Backend: Rspec
     - Frontend: Mocha, Chai, and Karma
+    - Service: Travis 
 - Task runner: Grunt
 
 ## Architecture
