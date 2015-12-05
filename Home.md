@@ -62,7 +62,24 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 #### MVP UX Flow Chart
 
-![MVP UX Flow Chart](https://cldup.com/fFCB0098W7.png "MVP UX Flow Chart")
+![MVP UX Flow Chart](https://cldup.com/fFCB0098W7.png "MVP UX Flow Chart”)
+
+#### MVP router
+
+**/**
+/signin
+/signout
+/register
+/dashboard
+/public/:username
+
+**API**
+GET /api/profile/:id
+GET /api/browse/:location
+POST /api/user/signin
+POST /api/user/singout
+POST /api/user/create
+POST /api/vote
 
 ## Team
 
