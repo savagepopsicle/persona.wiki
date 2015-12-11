@@ -103,19 +103,17 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 ```
 {
-  users: [
-    {
-      userId: userId, 
-      firstName: firstName, 
-      lastName: lastName, 
-      traits: [
-        {
-          trait: traitName, 
-          votes: votes
-        }
-      ]
-    }
-  ]
+  users: {
+    userId: userId, 
+    firstName: firstName, 
+    lastName: lastName, 
+    traits: [
+      {
+        trait: traitName, 
+        votes: votes
+      }
+    ]
+  }
 }
 ```
 
