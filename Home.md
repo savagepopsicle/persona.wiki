@@ -91,7 +91,7 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 * POST /api/user/create: `{username: username, password: password}`
 * POST /api/vote: `{id: userId, trait: trait, vote: vote(up/down, string)}`
 
-* GET /api/profile/:id: 
+* GET /api/profile/:id
 ```
 {
   users: [
@@ -109,7 +109,7 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
   ]
 };
 ```
-* GET /api/browse/: {};
+* GET /api/browse/: `{users: [{userId: }]}`
 
 ## Team
 
