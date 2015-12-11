@@ -87,9 +87,9 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 ### MVP Data format
 
-* POST /api/user/signin: {username: username, password: password};
-* POST /api/user/create: {username: username, password: password};
-* POST /api/vote: {id: userId, trait: ‘string’, vote: ‘string’};
+* POST /api/user/signin: `{username: username, password: password}`
+* POST /api/user/create: `{username: username, password: password}`
+* POST /api/vote: `{id: userId, trait: trait, vote: vote(up/down, string)}`
 
 * GET /api/profile/:id: 
 ```
