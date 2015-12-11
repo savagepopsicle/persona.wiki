@@ -106,8 +106,8 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
   users: [
     {
       userId: userId, 
-      firstname: firstname, 
-      lastname: lastname, 
+      firstName: firstName, 
+      lastName: lastName, 
       traits: [
         {
           trait: traitName, 
@@ -121,7 +121,7 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 * GET /api/browse/
 
-`{users: [{userId: userId, firstname: firstname, lastname: lastname}]}`
+`{users: [{userId: userId, firstName: firstName, lastName: lastName}]}`
 
 ## Team
 
