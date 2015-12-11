@@ -68,6 +68,7 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 #### MVP router
 
 ##### User view
+
 - /
 - /signin
 - /signout
@@ -76,12 +77,36 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 - /public/:username
 
 ##### API
+
 * GET /api/profile/:id
-* GET /api/browse/:location
+* GET /api/browse/
 * POST /api/user/signin
-* POST /api/user/singout
+* POST /api/user/signout
 * POST /api/user/create
 * POST /api/vote
+
+### MVP Data format
+
+* POST /api/user/signin: {username: username, password: password};
+* POST /api/user/create: {username: username, password: password};
+* POST /api/vote: {id: userId, trait: ‘string’, vote: ‘string’};
+
+* GET /api/profile/:id: 
+```
+{users: [
+  {
+  userId: userId, 
+  firstname: firstname, 
+  lastname: lastname, 
+  traits: [{
+    trait: traitName, 
+    votes: votes
+  }]
+  }
+  ]
+};
+```
+* GET /api/browse/: {};
 
 ## Team
 
