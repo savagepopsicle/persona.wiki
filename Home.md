@@ -93,16 +93,19 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 * GET /api/profile/:id: 
 ```
-{users: [
-  {
-  userId: userId, 
-  firstname: firstname, 
-  lastname: lastname, 
-  traits: [{
-    trait: traitName, 
-    votes: votes
-  }]
-  }
+{
+  users: [
+    {
+      userId: userId, 
+      firstname: firstname, 
+      lastname: lastname, 
+      traits: [
+        {
+          trait: traitName, 
+          votes: votes
+        }
+      ]
+    }
   ]
 };
 ```
