@@ -87,11 +87,20 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 ### MVP Data format
 
-* POST /api/user/signin: `{username: username, password: password}`
-* POST /api/user/create: `{username: username, password: password}`
-* POST /api/vote: `{id: userId, trait: trait, vote: vote(up/down, string)}`
+* POST /api/user/signin
+
+`{username: username, password: password}`
+
+* POST /api/user/create 
+
+`{username: username, password: password}`
+
+* POST /api/vote
+
+`{id: userId, trait: trait, vote: vote(up/down, string)}`
 
 * GET /api/profile/:id
+
 ```
 {
   users: [
@@ -107,9 +116,12 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
       ]
     }
   ]
-};
+}
 ```
-* GET /api/browse/: `{users: [{userId: }]}`
+
+* GET /api/browse/
+
+`{users: [{userId: userId, firstname: firstname, lastname: lastname}]}`
 
 ## Team
 
