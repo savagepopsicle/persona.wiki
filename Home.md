@@ -93,7 +93,7 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 * POST /api/user/create 
 
-`{username: username, password: password}`
+`{username: username, firstName: firstName, lastName: lastName, password: password, email: email}`
 
 * POST /api/vote
 
@@ -103,7 +103,6 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 ```
 {
-  users: {
     userId: userId, 
     firstName: firstName, 
     lastName: lastName, 
@@ -113,7 +112,6 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
         votes: votes
       }
     ]
-  }
 }
 ```
 
