@@ -1,4 +1,6 @@
 Welcome to the Like wiki! You can find information related to the development of Like and everything else.
+##Current Project Vision:
+An app for crowd sourcing personality test
 
 ## Week Schedule
 
