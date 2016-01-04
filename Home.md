@@ -41,8 +41,8 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 
 ## Tech Stack
 
-- Server: Ruby on Rails (for rapid prototyping, iteration, and tighter SQL database integration)
-- Database: PostgreSQL (with Active Record)
+- Server: Node.js, Express, Passport, Sequelize
+- Database: PostgreSQL
 - Frontend: AngularJS
 - Deployment: AWS
 - Testing:
@@ -76,50 +76,19 @@ Should pass all test and rebase from `savagepopsicle/like/master` before merge.
 - /signout
 - /register
 - /dashboard
-- /public/:username
+- /id/:id
 
 ##### API
 
+* POST /api/signin
+* POST /api/signout
+* GET /api/profile/
+* POST /api/profile/
+* PUT /api/profile/
+* DELETE /api/profile/
 * GET /api/profile/:id
-* GET /api/browse/
-* POST /api/user/signin
-* POST /api/user/signout
-* POST /api/user/create
+* GET /api/users/
 * POST /api/vote
-
-### MVP Data format
-
-* POST /api/user/signin
-
-`{username: username, password: password}`
-
-* POST /api/user/create 
-
-`{username: username, firstName: firstName, lastName: lastName, password: password, email: email}`
-
-* POST /api/vote
-
-`{id: userId, trait: trait, vote: vote(up/down, string)}`
-
-* GET /api/profile/:id
-
-```
-{
-    userId: userId, 
-    firstName: firstName, 
-    lastName: lastName, 
-    traits: [
-      {
-        trait: traitName, 
-        votes: votes
-      }
-    ]
-}
-```
-
-* GET /api/browse/
-
-`{users: [{userId: userId, firstName: firstName, lastName: lastName}]}`
 
 ## Team
 
